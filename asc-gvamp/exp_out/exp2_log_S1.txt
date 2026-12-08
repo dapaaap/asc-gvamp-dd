@@ -1,0 +1,114 @@
+
+=== EXP2 baseline ===
+*** C-band Fiber-Optic Communication System ***
+------------------------------------------------------------
+Parameter                 | Value                         
+------------------------------------------------------------
+Modulation                | 16 - ASK
+Constellation offset      | 0.20
+Gaussian Shaping          | 0.00
+Pulse shape               | RRC
+Roll-off factor           | 0.010
+Precoder                  | Real orth. (FFT) + rand. phase of eigs.
+TX AWGN variance          | 1.000
+RX AWGN variance          | None
+Fiber length              | 4.0 km
+Symbol rate               | 300.0 GBd
+PD Filter                 | Active
+ADC Filter                | None
+Detector                  | Square-law detector
+------------------------------------------------------------
+
+Measured (normalized) power per symbol: 1.00
+
+Starting iterations ...
+SIC 1/1 | SNR 1/4 | Block 1/6 | Try 1/1
+SIC 1/1 | SNR 2/4 | Block 1/6 | Try 1/1
+SIC 1/1 | SNR 3/4 | Block 1/6 | Try 1/1
+SIC 1/1 | SNR 4/4 | Block 1/6 | Try 1/1
+SIC 1/1 | SNR 1/4 | Block 2/6 | Try 1/1
+SIC 1/1 | SNR 2/4 | Block 2/6 | Try 1/1
+SIC 1/1 | SNR 3/4 | Block 2/6 | Try 1/1
+SIC 1/1 | SNR 4/4 | Block 2/6 | Try 1/1
+SIC 1/1 | SNR 1/4 | Block 3/6 | Try 1/1
+SIC 1/1 | SNR 2/4 | Block 3/6 | Try 1/1
+SIC 1/1 | SNR 3/4 | Block 3/6 | Try 1/1
+SIC 1/1 | SNR 4/4 | Block 3/6 | Try 1/1
+SIC 1/1 | SNR 1/4 | Block 4/6 | Try 1/1
+SIC 1/1 | SNR 2/4 | Block 4/6 | Try 1/1
+SIC 1/1 | SNR 3/4 | Block 4/6 | Try 1/1
+SIC 1/1 | SNR 4/4 | Block 4/6 | Try 1/1
+SIC 1/1 | SNR 1/4 | Block 5/6 | Try 1/1
+SIC 1/1 | SNR 2/4 | Block 5/6 | Try 1/1
+SIC 1/1 | SNR 3/4 | Block 5/6 | Try 1/1
+SIC 1/1 | SNR 4/4 | Block 5/6 | Try 1/1
+SIC 1/1 | SNR 1/4 | Block 6/6 | Try 1/1
+SIC 1/1 | SNR 2/4 | Block 6/6 | Try 1/1
+SIC 1/1 | SNR 3/4 | Block 6/6 | Try 1/1
+SIC 1/1 | SNR 4/4 | Block 6/6 | Try 1/1
+
+ans = 
+
+  15 string array
+
+    "IqYXs_1"    "1.2719"    "2.441"    "3.4733"    "3.9861"
+
+ASC on=0 (tau=1e-04, P=8, Imin=30) | stop iterations: [69.5 54 57.5 50.5] | runtime [s]: [4.09 3.27 3.4 2.97]
+
+=== EXP2 ASC ===
+*** C-band Fiber-Optic Communication System ***
+------------------------------------------------------------
+Parameter                 | Value                         
+------------------------------------------------------------
+Modulation                | 16 - ASK
+Constellation offset      | 0.20
+Gaussian Shaping          | 0.00
+Pulse shape               | RRC
+Roll-off factor           | 0.010
+Precoder                  | Real orth. (FFT) + rand. phase of eigs.
+TX AWGN variance          | 1.000
+RX AWGN variance          | None
+Fiber length              | 4.0 km
+Symbol rate               | 300.0 GBd
+PD Filter                 | Active
+ADC Filter                | None
+Detector                  | Square-law detector
+------------------------------------------------------------
+
+Measured (normalized) power per symbol: 1.00
+
+Starting iterations ...
+SIC 1/1 | SNR 1/4 | Block 1/6 | Try 1/1
+SIC 1/1 | SNR 2/4 | Block 1/6 | Try 1/1
+SIC 1/1 | SNR 3/4 | Block 1/6 | Try 1/1
+SIC 1/1 | SNR 4/4 | Block 1/6 | Try 1/1
+SIC 1/1 | SNR 1/4 | Block 2/6 | Try 1/1
+SIC 1/1 | SNR 2/4 | Block 2/6 | Try 1/1
+SIC 1/1 | SNR 3/4 | Block 2/6 | Try 1/1
+SIC 1/1 | SNR 4/4 | Block 2/6 | Try 1/1
+SIC 1/1 | SNR 1/4 | Block 3/6 | Try 1/1
+SIC 1/1 | SNR 2/4 | Block 3/6 | Try 1/1
+SIC 1/1 | SNR 3/4 | Block 3/6 | Try 1/1
+SIC 1/1 | SNR 4/4 | Block 3/6 | Try 1/1
+SIC 1/1 | SNR 1/4 | Block 4/6 | Try 1/1
+SIC 1/1 | SNR 2/4 | Block 4/6 | Try 1/1
+SIC 1/1 | SNR 3/4 | Block 4/6 | Try 1/1
+SIC 1/1 | SNR 4/4 | Block 4/6 | Try 1/1
+SIC 1/1 | SNR 1/4 | Block 5/6 | Try 1/1
+SIC 1/1 | SNR 2/4 | Block 5/6 | Try 1/1
+SIC 1/1 | SNR 3/4 | Block 5/6 | Try 1/1
+SIC 1/1 | SNR 4/4 | Block 5/6 | Try 1/1
+SIC 1/1 | SNR 1/4 | Block 6/6 | Try 1/1
+SIC 1/1 | SNR 2/4 | Block 6/6 | Try 1/1
+SIC 1/1 | SNR 3/4 | Block 6/6 | Try 1/1
+SIC 1/1 | SNR 4/4 | Block 6/6 | Try 1/1
+
+ans = 
+
+  15 string array
+
+    "IqYXs_1"    "1.2716"    "2.3593"    "3.473"    "3.9862"
+
+ASC on=1 (tau=3e-03, P=8, Imin=35) | stop iterations: [63.5 42 46.5 39.5] | runtime [s]: [3.77 2.55 2.81 2.33]
+Mean iteration saving: 17.9 % | mean rate change: -0.84 %
+EXP2 done.

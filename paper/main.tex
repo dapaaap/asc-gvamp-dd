@@ -1,0 +1,82 @@
+\documentclass[conference]{IEEEtran}
+\IEEEoverridecommandlockouts
+
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{url}
+\usepackage[hidelinks]{hyperref}
+
+\setlength{\textfloatsep}{4pt plus 1pt minus 1pt}
+\setlength{\floatsep}{4pt plus 1pt minus 1pt}
+\setlength{\intextsep}{4pt plus 1pt minus 1pt}
+\setlength{\abovedisplayskip}{3pt}
+\setlength{\belowdisplayskip}{3pt}
+\setlength{\abovedisplayshortskip}{2pt}
+\setlength{\belowdisplayshortskip}{2pt}
+\renewcommand{\baselinestretch}{0.97}
+
+\begin{document}
+
+\title{Adaptive Stopping Criterion for GVAMP-SIC Detection in Bandlimited Direct-Detection Channels}
+
+\author{\IEEEauthorblockN{Adif Dafa Raihan, Cindy Auliya, Fatiya Azzahra,\\
+Grasia Okta Adelia, and Andryansyah Amir}
+\IEEEauthorblockA{NIM 124400055, 124400045, 124400051, 124400059, 124400065 $\cdot$ Group RC-G1\\
+Teknik Telekomunikasi, ITERA, Lampung, Indonesia $\cdot$ \href{mailto:adif.124400055@student.itera.ac.id}{adif.124400055@student.itera.ac.id}}}
+
+\maketitle
+
+\begin{abstract}
+GVAMP with successive interference cancellation reaches near-capacity rates on bandlimited direct-detection links, but its cost is set by an iteration budget that outlives convergence. We propose an adaptive stopping criterion (ASC) that halts GVAMP once the generalized mutual information (GMI) moves less than $\tau$ over $P$ consecutive iterations, after a guard $I_{\min}$. On a 4\,km, 300\,GBaud 16-ASK-0.2 link it removes 19\,\% of the iterations at 18\,dB with no measurable rate loss.
+\end{abstract}
+
+\section{Introduction}
+\IEEEPARstart{S}{hort}-reach optical links use IM/DD, but at 300\,GBaud dispersion and square-law detection cause severe ISI and phase retrieval. The GVAMP-SIC receiver of Plabst \emph{et al.}~\cite{plabst2026} pairs a GAMP engine, whose output denoiser models photodetection, with SIC, approaching coherent capacity. Its loop ends when damping collapses or after 250 iterations, long after the GMI saturates; worse, convergence has a plateau before an annealing-driven descent, so stopping on the plateau costs up to 20\,\% of the rate. We propose an ASC on the GMI with tolerance $\tau$, window $P$, and guard $I_{\min}$, to our knowledge the first rate-aware stopping rule for GVAMP-SIC-DD.
+
+\section{System Model}
+Symbols $X_k$ follow $M$-ASK with offset $o\in[0,1]$, $\mathcal{A}=\{\pm1,\dots,\pm(M-1)\}/(M-1)+o$, where $o=0$ and $o=1$ are bipolar and unipolar. After pulse shaping and $L$\,km of fiber, the photocurrent is sampled twice per symbol,
+\begin{equation}
+Y(t)=g_{\mathrm{rx}}(t)*\bigl(\lvert X(t)+N_1(t)\rvert^{2}+N_2(t)\bigr),
+\label{eq:channel}
+\end{equation}
+with optical noise $N_1$, electrical noise $N_2$, and front end $g_{\mathrm{rx}}$. GVAMP passes messages between an output denoiser evaluating $p(y_k\mid x_k)$ for \eqref{eq:channel} and an input denoiser enforcing $\mathcal{A}$; one iteration costs $\mathcal{O}(N\log N)$, so block cost grows with the stop iteration $K$.
+
+\section{Proposed Adaptive Stopping Criterion}
+The baseline stops when damping falls below a threshold~\cite{plabst2026}, only loosely coupled to the GMI. With $\delta_k=\lvert I_k-I_{k-1}\rvert/\max(\lvert I_k\rvert,\varepsilon)$, ASC stops at
+\begin{equation}
+K=\min\Bigl\{k\ge I_{\min}:\ \max_{j=k-P+1}^{k}\delta_j<\tau\Bigr\},
+\label{eq:asc}
+\end{equation}
+By \eqref{eq:asc}, the GMI must stay in a relative band $\tau$ for $P$ consecutive iterations: $\tau$ sets the accuracy floor, $P$ rejects flat samples from damping roll-backs, and $I_{\min}$ must exceed the annealing horizon. As the GMI is a fixed-point functional of the state-evolution variances, a stalled GMI bounds the rate; ASC reuses $I_k$ and adds no FFT.
+
+\section{Results and Discussion}
+We reproduce the pre-PD setup of~\cite{plabst2026,repo}: $M=16$, $o=0.2$, $L=4$\,km, $R_s=300$\,GBaud, roll-off $0.01$, $N=2048$, $S=1$, and six blocks per point.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.82\columnwidth]{figs/fig_paper_rate.pdf}
+\caption{Baseline and ASC share the same trajectory until ASC stops (18\,dB).}
+\label{fig:conv}
+\end{figure}
+
+In Fig.~\ref{fig:conv} the curves coincide until ASC stops the detector, so ASC truncates the trajectory without perturbing it. It removes 8.6--22.2\,\% of the iterations over 6--24\,dB (57.5$\to$46.5 at 18\,dB), the rate is unchanged (3.473 and 3.986\,bpcu, NMSE within 0.03\,dB), and the runtime falls from 3.40 to 2.81\,s. At 12\,dB one block stops on the plateau and loses 3.4\,\%.
+
+With $P=8$ and $I_{\min}=35$, raising $\tau$ from $3\times10^{-4}$ to $3\times10^{-2}$ lowers the iterations from 40.3 to 33.7 at a loss growing from 0.0 to 0.18\,\%, while $I_{\min}=10$ fires on the plateau and loses 8.1\,\%; we adopt $(\tau,P,I_{\min})=(3\times10^{-3},8,35)$. At $S=4$ the saving is 10.5\,\% (16-ASK-0.2) and 2.0\,\% (unipolar 16-ASK-1).
+
+\section{Conclusion}
+ASC removes 19\,\% of the iterations at 18\,dB without measurable rate loss. The guard separates a safe saving from a collapse of up to 22\,\%, validating the hypothesis, but $I_{\min}$ must track the annealing schedule, needing one calibration per operating point.
+
+\section*{Acknowledgment}
+{\small Generative AI was used for brainstorming, language refinement, and code debugging; the research idea, implementation, verification, and interpretation remain with the author.}
+
+{\small
+\begin{thebibliography}{2}
+\bibitem{plabst2026}
+D.~Plabst, M.~Akrout, T.~Prinz, A.~Mezghani, and G.~Kramer, ``Information rates of approximate message passing for bandlimited direct-detection channels,'' \emph{IEEE Trans. Inf. Theory}, vol.~72, no.~9, pp.~6655--6678, 2026.
+
+\bibitem{repo}
+D.~Plabst, ``gvamp-sic-dd,'' GitHub, 2026. [Online]. Available: \url{https://github.com/DPlabst/gvamp-sic-dd}
+\end{thebibliography}
+}
+
+\end{document}

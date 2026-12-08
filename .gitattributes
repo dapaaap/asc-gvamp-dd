@@ -1,0 +1,9 @@
+* text=auto eol=lf
+
+# binaries — never touch line endings
+*.mat binary
+*.pdf binary
+*.png binary
+*.mlx binary
+*.zip binary
+*.fig binary

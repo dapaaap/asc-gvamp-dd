@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the upstream paper and this repository."
+title: "ASC-GVAMP: Adaptive Stopping Criterion for GVAMP on Bandlimited Direct-Detection Channels"
+abstract: "Course project (TT25-31003, ITERA, group RC-G1) that adds an adaptive stopping criterion to the GVAMP/SIC direct-detection receiver of Plabst et al."
+type: software
+license: MIT
+authors:
+  - family-names: "Raihan"
+    given-names: "Adif Dafa"
+  - family-names: "Auliya"
+    given-names: "Cindy"
+  - family-names: "Azzahra"
+    given-names: "Fatiya"
+  - family-names: "Adelia"
+    given-names: "Grasia Okta"
+  - family-names: "Amir"
+    given-names: "Andryansyah"
+repository-code: "https://github.com/dapaaap/asc-gvamp-dd"
+references:
+  - type: article
+    title: "Information Rates of Approximate Message Passing for Bandlimited Direct-Detection Channels"
+    authors:
+      - family-names: "Plabst"
+        given-names: "Daniel"
+      - family-names: "Akrout"
+        given-names: "Mohamed"
+      - family-names: "Prinz"
+        given-names: "Tobias"
+      - family-names: "Mezghani"
+        given-names: "Amine"
+      - family-names: "Kramer"
+        given-names: "Gerhard"
+    journal: "IEEE Transactions on Information Theory"
+    volume: 72
+    issue: 9
+    start: 6655
+    end: 6678
+    year: 2026
+    doi: "10.1109/TIT.2026.3686091"

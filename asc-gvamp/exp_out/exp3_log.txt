@@ -1,0 +1,855 @@
+
+=== EXP3 baseline ===
+*** C-band Fiber-Optic Communication System ***
+------------------------------------------------------------
+Parameter                 | Value                         
+------------------------------------------------------------
+Modulation                | 16 - ASK
+Constellation offset      | 0.20
+Gaussian Shaping          | 0.00
+Pulse shape               | RRC
+Roll-off factor           | 0.010
+Precoder                  | Real orth. (FFT) + rand. phase of eigs.
+TX AWGN variance          | 1.000
+RX AWGN variance          | None
+Fiber length              | 4.0 km
+Symbol rate               | 300.0 GBd
+PD Filter                 | Active
+ADC Filter                | None
+Detector                  | Square-law detector
+------------------------------------------------------------
+
+Measured (normalized) power per symbol: 1.00
+
+Starting iterations ...
+SIC 1/2 | SNR 1/1 | Block 1/3 | Try 1/1
+SIC 1/2 | SNR 1/1 | Block 2/3 | Try 1/1
+SIC 1/2 | SNR 1/1 | Block 3/3 | Try 1/1
+*** C-band Fiber-Optic Communication System ***
+------------------------------------------------------------
+Parameter                 | Value                         
+------------------------------------------------------------
+Modulation                | 16 - ASK
+Constellation offset      | 0.20
+Gaussian Shaping          | 0.00
+Pulse shape               | RRC
+Roll-off factor           | 0.010
+Precoder                  | Real orth. (FFT) + rand. phase of eigs.
+TX AWGN variance          | 1.000
+RX AWGN variance          | None
+Fiber length              | 4.0 km
+Symbol rate               | 300.0 GBd
+PD Filter                 | Active
+ADC Filter                | None
+Detector                  | Square-law detector
+------------------------------------------------------------
+
+Measured (normalized) power per symbol: 1.00
+
+Starting iterations ...
+SIC 2/2 | SNR 1/1 | Block 1/3 | Try 1/1
+SIC 2/2 | SNR 1/1 | Block 2/3 | Try 1/1
+SIC 2/2 | SNR 1/1 | Block 3/3 | Try 1/1
+
+ans = 
+
+  22 string array
+
+    "IqYXs_1"    "3.5012"
+    "IqYXs_2"    "3.7671"
+
+ASC on=0 (tau=1e-04, P=8, Imin=30) | stop iterations: [52.5 30 43] | runtime [s]: [1.56 0.56 0.94]
+
+=== EXP3 tau=3e-02 ===
+*** C-band Fiber-Optic Communication System ***
+------------------------------------------------------------
+Parameter                 | Value                         
+------------------------------------------------------------
+Modulation                | 16 - ASK
+Constellation offset      | 0.20
+Gaussian Shaping          | 0.00
+Pulse shape               | RRC
+Roll-off factor           | 0.010
+Precoder                  | Real orth. (FFT) + rand. phase of eigs.
+TX AWGN variance          | 1.000
+RX AWGN variance          | None
+Fiber length              | 4.0 km
+Symbol rate               | 300.0 GBd
+PD Filter                 | Active
+ADC Filter                | None
+Detector                  | Square-law detector
+------------------------------------------------------------
+
+Measured (normalized) power per symbol: 1.00
+
+Starting iterations ...
+SIC 1/2 | SNR 1/1 | Block 1/3 | Try 1/1
+SIC 1/2 | SNR 1/1 | Block 2/3 | Try 1/1
+SIC 1/2 | SNR 1/1 | Block 3/3 | Try 1/1
+*** C-band Fiber-Optic Communication System ***
+------------------------------------------------------------
+Parameter                 | Value                         
+------------------------------------------------------------
+Modulation                | 16 - ASK
+Constellation offset      | 0.20
+Gaussian Shaping          | 0.00
+Pulse shape               | RRC
+Roll-off factor           | 0.010
+Precoder                  | Real orth. (FFT) + rand. phase of eigs.
+TX AWGN variance          | 1.000
+RX AWGN variance          | None
+Fiber length              | 4.0 km
+Symbol rate               | 300.0 GBd
+PD Filter                 | Active
+ADC Filter                | None
+Detector                  | Square-law detector
+------------------------------------------------------------
+
+Measured (normalized) power per symbol: 1.00
+
+Starting iterations ...
+SIC 2/2 | SNR 1/1 | Block 1/3 | Try 1/1
+SIC 2/2 | SNR 1/1 | Block 2/3 | Try 1/1
+SIC 2/2 | SNR 1/1 | Block 3/3 | Try 1/1
+
+ans = 
+
+  22 string array
+
+    "IqYXs_1"    "3.4878"
+    "IqYXs_2"    "3.7673"
+
+ASC on=1 (tau=3e-02, P=8, Imin=35) | stop iterations: [39 26.5 35.5] | runtime [s]: [0.93 0.56 0.76]
+
+=== EXP3 tau=1e-02 ===
+*** C-band Fiber-Optic Communication System ***
+------------------------------------------------------------
+Parameter                 | Value                         
+------------------------------------------------------------
+Modulation                | 16 - ASK
+Constellation offset      | 0.20
+Gaussian Shaping          | 0.00
+Pulse shape               | RRC
+Roll-off factor           | 0.010
+Precoder                  | Real orth. (FFT) + rand. phase of eigs.
+TX AWGN variance          | 1.000
+RX AWGN variance          | None
+Fiber length              | 4.0 km
+Symbol rate               | 300.0 GBd
+PD Filter                 | Active
+ADC Filter                | None
+Detector                  | Square-law detector
+------------------------------------------------------------
+
+Measured (normalized) power per symbol: 1.00
+
+Starting iterations ...
+SIC 1/2 | SNR 1/1 | Block 1/3 | Try 1/1
+SIC 1/2 | SNR 1/1 | Block 2/3 | Try 1/1
+SIC 1/2 | SNR 1/1 | Block 3/3 | Try 1/1
+*** C-band Fiber-Optic Communication System ***
+------------------------------------------------------------
+Parameter                 | Value                         
+------------------------------------------------------------
+Modulation                | 16 - ASK
+Constellation offset      | 0.20
+Gaussian Shaping          | 0.00
+Pulse shape               | RRC
+Roll-off factor           | 0.010
+Precoder                  | Real orth. (FFT) + rand. phase of eigs.
+TX AWGN variance          | 1.000
+RX AWGN variance          | None
+Fiber length              | 4.0 km
+Symbol rate               | 300.0 GBd
+PD Filter                 | Active
+ADC Filter                | None
+Detector                  | Square-law detector
+------------------------------------------------------------
+
+Measured (normalized) power per symbol: 1.00
+
+Starting iterations ...
+SIC 2/2 | SNR 1/1 | Block 1/3 | Try 1/1
+SIC 2/2 | SNR 1/1 | Block 2/3 | Try 1/1
+SIC 2/2 | SNR 1/1 | Block 3/3 | Try 1/1
+
+ans = 
+
+  22 string array
+
+    "IqYXs_1"    "3.4985"
+    "IqYXs_2"    "3.7673"
+
+ASC on=1 (tau=1e-02, P=8, Imin=35) | stop iterations: [41.5 26.5 37] | runtime [s]: [0.96 0.53 0.86]
+
+=== EXP3 tau=3e-03 ===
+*** C-band Fiber-Optic Communication System ***
+------------------------------------------------------------
+Parameter                 | Value                         
+------------------------------------------------------------
+Modulation                | 16 - ASK
+Constellation offset      | 0.20
+Gaussian Shaping          | 0.00
+Pulse shape               | RRC
+Roll-off factor           | 0.010
+Precoder                  | Real orth. (FFT) + rand. phase of eigs.
+TX AWGN variance          | 1.000
+RX AWGN variance          | None
+Fiber length              | 4.0 km
+Symbol rate               | 300.0 GBd
+PD Filter                 | Active
+ADC Filter                | None
+Detector                  | Square-law detector
+------------------------------------------------------------
+
+Measured (normalized) power per symbol: 1.00
+
+Starting iterations ...
+SIC 1/2 | SNR 1/1 | Block 1/3 | Try 1/1
+SIC 1/2 | SNR 1/1 | Block 2/3 | Try 1/1
+SIC 1/2 | SNR 1/1 | Block 3/3 | Try 1/1
+*** C-band Fiber-Optic Communication System ***
+------------------------------------------------------------
+Parameter                 | Value                         
+------------------------------------------------------------
+Modulation                | 16 - ASK
+Constellation offset      | 0.20
+Gaussian Shaping          | 0.00
+Pulse shape               | RRC
+Roll-off factor           | 0.010
+Precoder                  | Real orth. (FFT) + rand. phase of eigs.
+TX AWGN variance          | 1.000
+RX AWGN variance          | None
+Fiber length              | 4.0 km
+Symbol rate               | 300.0 GBd
+PD Filter                 | Active
+ADC Filter                | None
+Detector                  | Square-law detector
+------------------------------------------------------------
+
+Measured (normalized) power per symbol: 1.00
+
+Starting iterations ...
+SIC 2/2 | SNR 1/1 | Block 1/3 | Try 1/1
+SIC 2/2 | SNR 1/1 | Block 2/3 | Try 1/1
+SIC 2/2 | SNR 1/1 | Block 3/3 | Try 1/1
+
+ans = 
+
+  22 string array
+
+    "IqYXs_1"    "3.4993"
+    "IqYXs_2"    "3.7673"
+
+ASC on=1 (tau=3e-03, P=8, Imin=35) | stop iterations: [43.5 26.5 38.5] | runtime [s]: [1.02 0.52 0.84]
+
+=== EXP3 tau=1e-03 ===
+*** C-band Fiber-Optic Communication System ***
+------------------------------------------------------------
+Parameter                 | Value                         
+------------------------------------------------------------
+Modulation                | 16 - ASK
+Constellation offset      | 0.20
+Gaussian Shaping          | 0.00
+Pulse shape               | RRC
+Roll-off factor           | 0.010
+Precoder                  | Real orth. (FFT) + rand. phase of eigs.
+TX AWGN variance          | 1.000
+RX AWGN variance          | None
+Fiber length              | 4.0 km
+Symbol rate               | 300.0 GBd
+PD Filter                 | Active
+ADC Filter                | None
+Detector                  | Square-law detector
+------------------------------------------------------------
+
+Measured (normalized) power per symbol: 1.00
+
+Starting iterations ...
+SIC 1/2 | SNR 1/1 | Block 1/3 | Try 1/1
+SIC 1/2 | SNR 1/1 | Block 2/3 | Try 1/1
+SIC 1/2 | SNR 1/1 | Block 3/3 | Try 1/1
+*** C-band Fiber-Optic Communication System ***
+------------------------------------------------------------
+Parameter                 | Value                         
+------------------------------------------------------------
+Modulation                | 16 - ASK
+Constellation offset      | 0.20
+Gaussian Shaping          | 0.00
+Pulse shape               | RRC
+Roll-off factor           | 0.010
+Precoder                  | Real orth. (FFT) + rand. phase of eigs.
+TX AWGN variance          | 1.000
+RX AWGN variance          | None
+Fiber length              | 4.0 km
+Symbol rate               | 300.0 GBd
+PD Filter                 | Active
+ADC Filter                | None
+Detector                  | Square-law detector
+------------------------------------------------------------
+
+Measured (normalized) power per symbol: 1.00
+
+Starting iterations ...
+SIC 2/2 | SNR 1/1 | Block 1/3 | Try 1/1
+SIC 2/2 | SNR 1/1 | Block 2/3 | Try 1/1
+SIC 2/2 | SNR 1/1 | Block 3/3 | Try 1/1
+
+ans = 
+
+  22 string array
+
+    "IqYXs_1"    "3.5009"
+    "IqYXs_2"    "3.7673"
+
+ASC on=1 (tau=1e-03, P=8, Imin=35) | stop iterations: [45.5 26.5 41.5] | runtime [s]: [1.06 0.52 0.9]
+
+=== EXP3 tau=3e-04 ===
+*** C-band Fiber-Optic Communication System ***
+------------------------------------------------------------
+Parameter                 | Value                         
+------------------------------------------------------------
+Modulation                | 16 - ASK
+Constellation offset      | 0.20
+Gaussian Shaping          | 0.00
+Pulse shape               | RRC
+Roll-off factor           | 0.010
+Precoder                  | Real orth. (FFT) + rand. phase of eigs.
+TX AWGN variance          | 1.000
+RX AWGN variance          | None
+Fiber length              | 4.0 km
+Symbol rate               | 300.0 GBd
+PD Filter                 | Active
+ADC Filter                | None
+Detector                  | Square-law detector
+------------------------------------------------------------
+
+Measured (normalized) power per symbol: 1.00
+
+Starting iterations ...
+SIC 1/2 | SNR 1/1 | Block 1/3 | Try 1/1
+SIC 1/2 | SNR 1/1 | Block 2/3 | Try 1/1
+SIC 1/2 | SNR 1/1 | Block 3/3 | Try 1/1
+*** C-band Fiber-Optic Communication System ***
+------------------------------------------------------------
+Parameter                 | Value                         
+------------------------------------------------------------
+Modulation                | 16 - ASK
+Constellation offset      | 0.20
+Gaussian Shaping          | 0.00
+Pulse shape               | RRC
+Roll-off factor           | 0.010
+Precoder                  | Real orth. (FFT) + rand. phase of eigs.
+TX AWGN variance          | 1.000
+RX AWGN variance          | None
+Fiber length              | 4.0 km
+Symbol rate               | 300.0 GBd
+PD Filter                 | Active
+ADC Filter                | None
+Detector                  | Square-law detector
+------------------------------------------------------------
+
+Measured (normalized) power per symbol: 1.00
+
+Starting iterations ...
+SIC 2/2 | SNR 1/1 | Block 1/3 | Try 1/1
+SIC 2/2 | SNR 1/1 | Block 2/3 | Try 1/1
+SIC 2/2 | SNR 1/1 | Block 3/3 | Try 1/1
+
+ans = 
+
+  22 string array
+
+    "IqYXs_1"    "3.5016"
+    "IqYXs_2"    "3.7672"
+
+ASC on=1 (tau=3e-04, P=8, Imin=35) | stop iterations: [48.5 29.5 43] | runtime [s]: [1.08 0.57 0.93]
+
+=== EXP3 P=2 ===
+*** C-band Fiber-Optic Communication System ***
+------------------------------------------------------------
+Parameter                 | Value                         
+------------------------------------------------------------
+Modulation                | 16 - ASK
+Constellation offset      | 0.20
+Gaussian Shaping          | 0.00
+Pulse shape               | RRC
+Roll-off factor           | 0.010
+Precoder                  | Real orth. (FFT) + rand. phase of eigs.
+TX AWGN variance          | 1.000
+RX AWGN variance          | None
+Fiber length              | 4.0 km
+Symbol rate               | 300.0 GBd
+PD Filter                 | Active
+ADC Filter                | None
+Detector                  | Square-law detector
+------------------------------------------------------------
+
+Measured (normalized) power per symbol: 1.00
+
+Starting iterations ...
+SIC 1/2 | SNR 1/1 | Block 1/3 | Try 1/1
+SIC 1/2 | SNR 1/1 | Block 2/3 | Try 1/1
+SIC 1/2 | SNR 1/1 | Block 3/3 | Try 1/1
+*** C-band Fiber-Optic Communication System ***
+------------------------------------------------------------
+Parameter                 | Value                         
+------------------------------------------------------------
+Modulation                | 16 - ASK
+Constellation offset      | 0.20
+Gaussian Shaping          | 0.00
+Pulse shape               | RRC
+Roll-off factor           | 0.010
+Precoder                  | Real orth. (FFT) + rand. phase of eigs.
+TX AWGN variance          | 1.000
+RX AWGN variance          | None
+Fiber length              | 4.0 km
+Symbol rate               | 300.0 GBd
+PD Filter                 | Active
+ADC Filter                | None
+Detector                  | Square-law detector
+------------------------------------------------------------
+
+Measured (normalized) power per symbol: 1.00
+
+Starting iterations ...
+SIC 2/2 | SNR 1/1 | Block 1/3 | Try 1/1
+SIC 2/2 | SNR 1/1 | Block 2/3 | Try 1/1
+SIC 2/2 | SNR 1/1 | Block 3/3 | Try 1/1
+
+ans = 
+
+  22 string array
+
+    "IqYXs_1"    "3.4972"
+    "IqYXs_2"    "3.7673"
+
+ASC on=1 (tau=3e-03, P=2, Imin=35) | stop iterations: [40.5 26.5 35.5] | runtime [s]: [0.92 0.53 0.73]
+
+=== EXP3 P=4 ===
+*** C-band Fiber-Optic Communication System ***
+------------------------------------------------------------
+Parameter                 | Value                         
+------------------------------------------------------------
+Modulation                | 16 - ASK
+Constellation offset      | 0.20
+Gaussian Shaping          | 0.00
+Pulse shape               | RRC
+Roll-off factor           | 0.010
+Precoder                  | Real orth. (FFT) + rand. phase of eigs.
+TX AWGN variance          | 1.000
+RX AWGN variance          | None
+Fiber length              | 4.0 km
+Symbol rate               | 300.0 GBd
+PD Filter                 | Active
+ADC Filter                | None
+Detector                  | Square-law detector
+------------------------------------------------------------
+
+Measured (normalized) power per symbol: 1.00
+
+Starting iterations ...
+SIC 1/2 | SNR 1/1 | Block 1/3 | Try 1/1
+SIC 1/2 | SNR 1/1 | Block 2/3 | Try 1/1
+SIC 1/2 | SNR 1/1 | Block 3/3 | Try 1/1
+*** C-band Fiber-Optic Communication System ***
+------------------------------------------------------------
+Parameter                 | Value                         
+------------------------------------------------------------
+Modulation                | 16 - ASK
+Constellation offset      | 0.20
+Gaussian Shaping          | 0.00
+Pulse shape               | RRC
+Roll-off factor           | 0.010
+Precoder                  | Real orth. (FFT) + rand. phase of eigs.
+TX AWGN variance          | 1.000
+RX AWGN variance          | None
+Fiber length              | 4.0 km
+Symbol rate               | 300.0 GBd
+PD Filter                 | Active
+ADC Filter                | None
+Detector                  | Square-law detector
+------------------------------------------------------------
+
+Measured (normalized) power per symbol: 1.00
+
+Starting iterations ...
+SIC 2/2 | SNR 1/1 | Block 1/3 | Try 1/1
+SIC 2/2 | SNR 1/1 | Block 2/3 | Try 1/1
+SIC 2/2 | SNR 1/1 | Block 3/3 | Try 1/1
+
+ans = 
+
+  22 string array
+
+    "IqYXs_1"    "3.4973"
+    "IqYXs_2"    "3.7673"
+
+ASC on=1 (tau=3e-03, P=4, Imin=35) | stop iterations: [41.5 26.5 36.5] | runtime [s]: [0.96 0.54 0.74]
+
+=== EXP3 P=8 ===
+*** C-band Fiber-Optic Communication System ***
+------------------------------------------------------------
+Parameter                 | Value                         
+------------------------------------------------------------
+Modulation                | 16 - ASK
+Constellation offset      | 0.20
+Gaussian Shaping          | 0.00
+Pulse shape               | RRC
+Roll-off factor           | 0.010
+Precoder                  | Real orth. (FFT) + rand. phase of eigs.
+TX AWGN variance          | 1.000
+RX AWGN variance          | None
+Fiber length              | 4.0 km
+Symbol rate               | 300.0 GBd
+PD Filter                 | Active
+ADC Filter                | None
+Detector                  | Square-law detector
+------------------------------------------------------------
+
+Measured (normalized) power per symbol: 1.00
+
+Starting iterations ...
+SIC 1/2 | SNR 1/1 | Block 1/3 | Try 1/1
+SIC 1/2 | SNR 1/1 | Block 2/3 | Try 1/1
+SIC 1/2 | SNR 1/1 | Block 3/3 | Try 1/1
+*** C-band Fiber-Optic Communication System ***
+------------------------------------------------------------
+Parameter                 | Value                         
+------------------------------------------------------------
+Modulation                | 16 - ASK
+Constellation offset      | 0.20
+Gaussian Shaping          | 0.00
+Pulse shape               | RRC
+Roll-off factor           | 0.010
+Precoder                  | Real orth. (FFT) + rand. phase of eigs.
+TX AWGN variance          | 1.000
+RX AWGN variance          | None
+Fiber length              | 4.0 km
+Symbol rate               | 300.0 GBd
+PD Filter                 | Active
+ADC Filter                | None
+Detector                  | Square-law detector
+------------------------------------------------------------
+
+Measured (normalized) power per symbol: 1.00
+
+Starting iterations ...
+SIC 2/2 | SNR 1/1 | Block 1/3 | Try 1/1
+SIC 2/2 | SNR 1/1 | Block 2/3 | Try 1/1
+SIC 2/2 | SNR 1/1 | Block 3/3 | Try 1/1
+
+ans = 
+
+  22 string array
+
+    "IqYXs_1"    "3.4993"
+    "IqYXs_2"    "3.7673"
+
+ASC on=1 (tau=3e-03, P=8, Imin=35) | stop iterations: [43.5 26.5 38.5] | runtime [s]: [0.95 0.49 0.87]
+
+=== EXP3 P=16 ===
+*** C-band Fiber-Optic Communication System ***
+------------------------------------------------------------
+Parameter                 | Value                         
+------------------------------------------------------------
+Modulation                | 16 - ASK
+Constellation offset      | 0.20
+Gaussian Shaping          | 0.00
+Pulse shape               | RRC
+Roll-off factor           | 0.010
+Precoder                  | Real orth. (FFT) + rand. phase of eigs.
+TX AWGN variance          | 1.000
+RX AWGN variance          | None
+Fiber length              | 4.0 km
+Symbol rate               | 300.0 GBd
+PD Filter                 | Active
+ADC Filter                | None
+Detector                  | Square-law detector
+------------------------------------------------------------
+
+Measured (normalized) power per symbol: 1.00
+
+Starting iterations ...
+SIC 1/2 | SNR 1/1 | Block 1/3 | Try 1/1
+SIC 1/2 | SNR 1/1 | Block 2/3 | Try 1/1
+SIC 1/2 | SNR 1/1 | Block 3/3 | Try 1/1
+*** C-band Fiber-Optic Communication System ***
+------------------------------------------------------------
+Parameter                 | Value                         
+------------------------------------------------------------
+Modulation                | 16 - ASK
+Constellation offset      | 0.20
+Gaussian Shaping          | 0.00
+Pulse shape               | RRC
+Roll-off factor           | 0.010
+Precoder                  | Real orth. (FFT) + rand. phase of eigs.
+TX AWGN variance          | 1.000
+RX AWGN variance          | None
+Fiber length              | 4.0 km
+Symbol rate               | 300.0 GBd
+PD Filter                 | Active
+ADC Filter                | None
+Detector                  | Square-law detector
+------------------------------------------------------------
+
+Measured (normalized) power per symbol: 1.00
+
+Starting iterations ...
+SIC 2/2 | SNR 1/1 | Block 1/3 | Try 1/1
+SIC 2/2 | SNR 1/1 | Block 2/3 | Try 1/1
+SIC 2/2 | SNR 1/1 | Block 3/3 | Try 1/1
+
+ans = 
+
+  22 string array
+
+    "IqYXs_1"    "3.5012"
+    "IqYXs_2"    "3.7673"
+
+ASC on=1 (tau=3e-03, P=16, Imin=35) | stop iterations: [47.5 26.5 42.5] | runtime [s]: [1.09 0.6 0.97]
+
+=== EXP3 Imin=10 ===
+*** C-band Fiber-Optic Communication System ***
+------------------------------------------------------------
+Parameter                 | Value                         
+------------------------------------------------------------
+Modulation                | 16 - ASK
+Constellation offset      | 0.20
+Gaussian Shaping          | 0.00
+Pulse shape               | RRC
+Roll-off factor           | 0.010
+Precoder                  | Real orth. (FFT) + rand. phase of eigs.
+TX AWGN variance          | 1.000
+RX AWGN variance          | None
+Fiber length              | 4.0 km
+Symbol rate               | 300.0 GBd
+PD Filter                 | Active
+ADC Filter                | None
+Detector                  | Square-law detector
+------------------------------------------------------------
+
+Measured (normalized) power per symbol: 1.00
+
+Starting iterations ...
+SIC 1/2 | SNR 1/1 | Block 1/3 | Try 1/1
+SIC 1/2 | SNR 1/1 | Block 2/3 | Try 1/1
+SIC 1/2 | SNR 1/1 | Block 3/3 | Try 1/1
+*** C-band Fiber-Optic Communication System ***
+------------------------------------------------------------
+Parameter                 | Value                         
+------------------------------------------------------------
+Modulation                | 16 - ASK
+Constellation offset      | 0.20
+Gaussian Shaping          | 0.00
+Pulse shape               | RRC
+Roll-off factor           | 0.010
+Precoder                  | Real orth. (FFT) + rand. phase of eigs.
+TX AWGN variance          | 1.000
+RX AWGN variance          | None
+Fiber length              | 4.0 km
+Symbol rate               | 300.0 GBd
+PD Filter                 | Active
+ADC Filter                | None
+Detector                  | Square-law detector
+------------------------------------------------------------
+
+Measured (normalized) power per symbol: 1.00
+
+Starting iterations ...
+SIC 2/2 | SNR 1/1 | Block 1/3 | Try 1/1
+SIC 2/2 | SNR 1/1 | Block 2/3 | Try 1/1
+SIC 2/2 | SNR 1/1 | Block 3/3 | Try 1/1
+
+ans = 
+
+  22 string array
+
+    "IqYXs_1"    "2.9146"
+    "IqYXs_2"    "3.7668"
+
+ASC on=1 (tau=3e-03, P=8, Imin=10) | stop iterations: [27.5 21.5 27.5] | runtime [s]: [0.59 0.43 0.57]
+
+=== EXP3 Imin=20 ===
+*** C-band Fiber-Optic Communication System ***
+------------------------------------------------------------
+Parameter                 | Value                         
+------------------------------------------------------------
+Modulation                | 16 - ASK
+Constellation offset      | 0.20
+Gaussian Shaping          | 0.00
+Pulse shape               | RRC
+Roll-off factor           | 0.010
+Precoder                  | Real orth. (FFT) + rand. phase of eigs.
+TX AWGN variance          | 1.000
+RX AWGN variance          | None
+Fiber length              | 4.0 km
+Symbol rate               | 300.0 GBd
+PD Filter                 | Active
+ADC Filter                | None
+Detector                  | Square-law detector
+------------------------------------------------------------
+
+Measured (normalized) power per symbol: 1.00
+
+Starting iterations ...
+SIC 1/2 | SNR 1/1 | Block 1/3 | Try 1/1
+SIC 1/2 | SNR 1/1 | Block 2/3 | Try 1/1
+SIC 1/2 | SNR 1/1 | Block 3/3 | Try 1/1
+*** C-band Fiber-Optic Communication System ***
+------------------------------------------------------------
+Parameter                 | Value                         
+------------------------------------------------------------
+Modulation                | 16 - ASK
+Constellation offset      | 0.20
+Gaussian Shaping          | 0.00
+Pulse shape               | RRC
+Roll-off factor           | 0.010
+Precoder                  | Real orth. (FFT) + rand. phase of eigs.
+TX AWGN variance          | 1.000
+RX AWGN variance          | None
+Fiber length              | 4.0 km
+Symbol rate               | 300.0 GBd
+PD Filter                 | Active
+ADC Filter                | None
+Detector                  | Square-law detector
+------------------------------------------------------------
+
+Measured (normalized) power per symbol: 1.00
+
+Starting iterations ...
+SIC 2/2 | SNR 1/1 | Block 1/3 | Try 1/1
+SIC 2/2 | SNR 1/1 | Block 2/3 | Try 1/1
+SIC 2/2 | SNR 1/1 | Block 3/3 | Try 1/1
+
+ans = 
+
+  22 string array
+
+    "IqYXs_1"    "2.9146"
+    "IqYXs_2"    "3.7668"
+
+ASC on=1 (tau=3e-03, P=8, Imin=20) | stop iterations: [27.5 21.5 27.5] | runtime [s]: [0.62 0.44 0.59]
+
+=== EXP3 Imin=35 ===
+*** C-band Fiber-Optic Communication System ***
+------------------------------------------------------------
+Parameter                 | Value                         
+------------------------------------------------------------
+Modulation                | 16 - ASK
+Constellation offset      | 0.20
+Gaussian Shaping          | 0.00
+Pulse shape               | RRC
+Roll-off factor           | 0.010
+Precoder                  | Real orth. (FFT) + rand. phase of eigs.
+TX AWGN variance          | 1.000
+RX AWGN variance          | None
+Fiber length              | 4.0 km
+Symbol rate               | 300.0 GBd
+PD Filter                 | Active
+ADC Filter                | None
+Detector                  | Square-law detector
+------------------------------------------------------------
+
+Measured (normalized) power per symbol: 1.00
+
+Starting iterations ...
+SIC 1/2 | SNR 1/1 | Block 1/3 | Try 1/1
+SIC 1/2 | SNR 1/1 | Block 2/3 | Try 1/1
+SIC 1/2 | SNR 1/1 | Block 3/3 | Try 1/1
+*** C-band Fiber-Optic Communication System ***
+------------------------------------------------------------
+Parameter                 | Value                         
+------------------------------------------------------------
+Modulation                | 16 - ASK
+Constellation offset      | 0.20
+Gaussian Shaping          | 0.00
+Pulse shape               | RRC
+Roll-off factor           | 0.010
+Precoder                  | Real orth. (FFT) + rand. phase of eigs.
+TX AWGN variance          | 1.000
+RX AWGN variance          | None
+Fiber length              | 4.0 km
+Symbol rate               | 300.0 GBd
+PD Filter                 | Active
+ADC Filter                | None
+Detector                  | Square-law detector
+------------------------------------------------------------
+
+Measured (normalized) power per symbol: 1.00
+
+Starting iterations ...
+SIC 2/2 | SNR 1/1 | Block 1/3 | Try 1/1
+SIC 2/2 | SNR 1/1 | Block 2/3 | Try 1/1
+SIC 2/2 | SNR 1/1 | Block 3/3 | Try 1/1
+
+ans = 
+
+  22 string array
+
+    "IqYXs_1"    "3.4993"
+    "IqYXs_2"    "3.7673"
+
+ASC on=1 (tau=3e-03, P=8, Imin=35) | stop iterations: [43.5 26.5 38.5] | runtime [s]: [0.97 0.5 0.83]
+
+=== EXP3 Imin=50 ===
+*** C-band Fiber-Optic Communication System ***
+------------------------------------------------------------
+Parameter                 | Value                         
+------------------------------------------------------------
+Modulation                | 16 - ASK
+Constellation offset      | 0.20
+Gaussian Shaping          | 0.00
+Pulse shape               | RRC
+Roll-off factor           | 0.010
+Precoder                  | Real orth. (FFT) + rand. phase of eigs.
+TX AWGN variance          | 1.000
+RX AWGN variance          | None
+Fiber length              | 4.0 km
+Symbol rate               | 300.0 GBd
+PD Filter                 | Active
+ADC Filter                | None
+Detector                  | Square-law detector
+------------------------------------------------------------
+
+Measured (normalized) power per symbol: 1.00
+
+Starting iterations ...
+SIC 1/2 | SNR 1/1 | Block 1/3 | Try 1/1
+SIC 1/2 | SNR 1/1 | Block 2/3 | Try 1/1
+SIC 1/2 | SNR 1/1 | Block 3/3 | Try 1/1
+*** C-band Fiber-Optic Communication System ***
+------------------------------------------------------------
+Parameter                 | Value                         
+------------------------------------------------------------
+Modulation                | 16 - ASK
+Constellation offset      | 0.20
+Gaussian Shaping          | 0.00
+Pulse shape               | RRC
+Roll-off factor           | 0.010
+Precoder                  | Real orth. (FFT) + rand. phase of eigs.
+TX AWGN variance          | 1.000
+RX AWGN variance          | None
+Fiber length              | 4.0 km
+Symbol rate               | 300.0 GBd
+PD Filter                 | Active
+ADC Filter                | None
+Detector                  | Square-law detector
+------------------------------------------------------------
+
+Measured (normalized) power per symbol: 1.00
+
+Starting iterations ...
+SIC 2/2 | SNR 1/1 | Block 1/3 | Try 1/1
+SIC 2/2 | SNR 1/1 | Block 2/3 | Try 1/1
+SIC 2/2 | SNR 1/1 | Block 3/3 | Try 1/1
+
+ans = 
+
+  22 string array
+
+    "IqYXs_1"    "3.4992"
+    "IqYXs_2"    "3.7671"
+
+ASC on=1 (tau=3e-03, P=8, Imin=50) | stop iterations: [43.5 30 42] | runtime [s]: [0.93 0.55 0.88]
+EXP3 done.

@@ -1,0 +1,396 @@
+
+=== EXP2 baseline ===
+*** C-band Fiber-Optic Communication System ***
+------------------------------------------------------------
+Parameter                 | Value                         
+------------------------------------------------------------
+Modulation                | 16 - ASK
+Constellation offset      | 0.20
+Gaussian Shaping          | 0.00
+Pulse shape               | RRC
+Roll-off factor           | 0.010
+Precoder                  | Real orth. (FFT) + rand. phase of eigs.
+TX AWGN variance          | 1.000
+RX AWGN variance          | None
+Fiber length              | 4.0 km
+Symbol rate               | 300.0 GBd
+PD Filter                 | Active
+ADC Filter                | None
+Detector                  | Square-law detector
+------------------------------------------------------------
+
+Measured (normalized) power per symbol: 1.00
+
+Starting iterations ...
+SIC 1/4 | SNR 1/4 | Block 1/6 | Try 1/1
+SIC 1/4 | SNR 2/4 | Block 1/6 | Try 1/1
+SIC 1/4 | SNR 3/4 | Block 1/6 | Try 1/1
+SIC 1/4 | SNR 4/4 | Block 1/6 | Try 1/1
+SIC 1/4 | SNR 1/4 | Block 2/6 | Try 1/1
+SIC 1/4 | SNR 2/4 | Block 2/6 | Try 1/1
+SIC 1/4 | SNR 3/4 | Block 2/6 | Try 1/1
+SIC 1/4 | SNR 4/4 | Block 2/6 | Try 1/1
+SIC 1/4 | SNR 1/4 | Block 3/6 | Try 1/1
+SIC 1/4 | SNR 2/4 | Block 3/6 | Try 1/1
+SIC 1/4 | SNR 3/4 | Block 3/6 | Try 1/1
+SIC 1/4 | SNR 4/4 | Block 3/6 | Try 1/1
+SIC 1/4 | SNR 1/4 | Block 4/6 | Try 1/1
+SIC 1/4 | SNR 2/4 | Block 4/6 | Try 1/1
+SIC 1/4 | SNR 3/4 | Block 4/6 | Try 1/1
+SIC 1/4 | SNR 4/4 | Block 4/6 | Try 1/1
+SIC 1/4 | SNR 1/4 | Block 5/6 | Try 1/1
+SIC 1/4 | SNR 2/4 | Block 5/6 | Try 1/1
+SIC 1/4 | SNR 3/4 | Block 5/6 | Try 1/1
+SIC 1/4 | SNR 4/4 | Block 5/6 | Try 1/1
+SIC 1/4 | SNR 1/4 | Block 6/6 | Try 1/1
+SIC 1/4 | SNR 2/4 | Block 6/6 | Try 1/1
+SIC 1/4 | SNR 3/4 | Block 6/6 | Try 1/1
+SIC 1/4 | SNR 4/4 | Block 6/6 | Try 1/1
+*** C-band Fiber-Optic Communication System ***
+------------------------------------------------------------
+Parameter                 | Value                         
+------------------------------------------------------------
+Modulation                | 16 - ASK
+Constellation offset      | 0.20
+Gaussian Shaping          | 0.00
+Pulse shape               | RRC
+Roll-off factor           | 0.010
+Precoder                  | Real orth. (FFT) + rand. phase of eigs.
+TX AWGN variance          | 1.000
+RX AWGN variance          | None
+Fiber length              | 4.0 km
+Symbol rate               | 300.0 GBd
+PD Filter                 | Active
+ADC Filter                | None
+Detector                  | Square-law detector
+------------------------------------------------------------
+
+Measured (normalized) power per symbol: 1.00
+
+Starting iterations ...
+SIC 2/4 | SNR 1/4 | Block 1/6 | Try 1/1
+SIC 2/4 | SNR 2/4 | Block 1/6 | Try 1/1
+SIC 2/4 | SNR 3/4 | Block 1/6 | Try 1/1
+SIC 2/4 | SNR 4/4 | Block 1/6 | Try 1/1
+SIC 2/4 | SNR 1/4 | Block 2/6 | Try 1/1
+SIC 2/4 | SNR 2/4 | Block 2/6 | Try 1/1
+SIC 2/4 | SNR 3/4 | Block 2/6 | Try 1/1
+SIC 2/4 | SNR 4/4 | Block 2/6 | Try 1/1
+SIC 2/4 | SNR 1/4 | Block 3/6 | Try 1/1
+SIC 2/4 | SNR 2/4 | Block 3/6 | Try 1/1
+SIC 2/4 | SNR 3/4 | Block 3/6 | Try 1/1
+SIC 2/4 | SNR 4/4 | Block 3/6 | Try 1/1
+SIC 2/4 | SNR 1/4 | Block 4/6 | Try 1/1
+SIC 2/4 | SNR 2/4 | Block 4/6 | Try 1/1
+SIC 2/4 | SNR 3/4 | Block 4/6 | Try 1/1
+SIC 2/4 | SNR 4/4 | Block 4/6 | Try 1/1
+SIC 2/4 | SNR 1/4 | Block 5/6 | Try 1/1
+SIC 2/4 | SNR 2/4 | Block 5/6 | Try 1/1
+SIC 2/4 | SNR 3/4 | Block 5/6 | Try 1/1
+SIC 2/4 | SNR 4/4 | Block 5/6 | Try 1/1
+SIC 2/4 | SNR 1/4 | Block 6/6 | Try 1/1
+SIC 2/4 | SNR 2/4 | Block 6/6 | Try 1/1
+SIC 2/4 | SNR 3/4 | Block 6/6 | Try 1/1
+SIC 2/4 | SNR 4/4 | Block 6/6 | Try 1/1
+*** C-band Fiber-Optic Communication System ***
+------------------------------------------------------------
+Parameter                 | Value                         
+------------------------------------------------------------
+Modulation                | 16 - ASK
+Constellation offset      | 0.20
+Gaussian Shaping          | 0.00
+Pulse shape               | RRC
+Roll-off factor           | 0.010
+Precoder                  | Real orth. (FFT) + rand. phase of eigs.
+TX AWGN variance          | 1.000
+RX AWGN variance          | None
+Fiber length              | 4.0 km
+Symbol rate               | 300.0 GBd
+PD Filter                 | Active
+ADC Filter                | None
+Detector                  | Square-law detector
+------------------------------------------------------------
+
+Measured (normalized) power per symbol: 1.00
+
+Starting iterations ...
+SIC 3/4 | SNR 1/4 | Block 1/6 | Try 1/1
+SIC 3/4 | SNR 2/4 | Block 1/6 | Try 1/1
+SIC 3/4 | SNR 3/4 | Block 1/6 | Try 1/1
+SIC 3/4 | SNR 4/4 | Block 1/6 | Try 1/1
+SIC 3/4 | SNR 1/4 | Block 2/6 | Try 1/1
+SIC 3/4 | SNR 2/4 | Block 2/6 | Try 1/1
+SIC 3/4 | SNR 3/4 | Block 2/6 | Try 1/1
+SIC 3/4 | SNR 4/4 | Block 2/6 | Try 1/1
+SIC 3/4 | SNR 1/4 | Block 3/6 | Try 1/1
+SIC 3/4 | SNR 2/4 | Block 3/6 | Try 1/1
+SIC 3/4 | SNR 3/4 | Block 3/6 | Try 1/1
+SIC 3/4 | SNR 4/4 | Block 3/6 | Try 1/1
+SIC 3/4 | SNR 1/4 | Block 4/6 | Try 1/1
+SIC 3/4 | SNR 2/4 | Block 4/6 | Try 1/1
+SIC 3/4 | SNR 3/4 | Block 4/6 | Try 1/1
+SIC 3/4 | SNR 4/4 | Block 4/6 | Try 1/1
+SIC 3/4 | SNR 1/4 | Block 5/6 | Try 1/1
+SIC 3/4 | SNR 2/4 | Block 5/6 | Try 1/1
+SIC 3/4 | SNR 3/4 | Block 5/6 | Try 1/1
+SIC 3/4 | SNR 4/4 | Block 5/6 | Try 1/1
+SIC 3/4 | SNR 1/4 | Block 6/6 | Try 1/1
+SIC 3/4 | SNR 2/4 | Block 6/6 | Try 1/1
+SIC 3/4 | SNR 3/4 | Block 6/6 | Try 1/1
+SIC 3/4 | SNR 4/4 | Block 6/6 | Try 1/1
+*** C-band Fiber-Optic Communication System ***
+------------------------------------------------------------
+Parameter                 | Value                         
+------------------------------------------------------------
+Modulation                | 16 - ASK
+Constellation offset      | 0.20
+Gaussian Shaping          | 0.00
+Pulse shape               | RRC
+Roll-off factor           | 0.010
+Precoder                  | Real orth. (FFT) + rand. phase of eigs.
+TX AWGN variance          | 1.000
+RX AWGN variance          | None
+Fiber length              | 4.0 km
+Symbol rate               | 300.0 GBd
+PD Filter                 | Active
+ADC Filter                | None
+Detector                  | Square-law detector
+------------------------------------------------------------
+
+Measured (normalized) power per symbol: 1.00
+
+Starting iterations ...
+SIC 4/4 | SNR 1/4 | Block 1/6 | Try 1/1
+SIC 4/4 | SNR 2/4 | Block 1/6 | Try 1/1
+SIC 4/4 | SNR 3/4 | Block 1/6 | Try 1/1
+SIC 4/4 | SNR 4/4 | Block 1/6 | Try 1/1
+SIC 4/4 | SNR 1/4 | Block 2/6 | Try 1/1
+SIC 4/4 | SNR 2/4 | Block 2/6 | Try 1/1
+SIC 4/4 | SNR 3/4 | Block 2/6 | Try 1/1
+SIC 4/4 | SNR 4/4 | Block 2/6 | Try 1/1
+SIC 4/4 | SNR 1/4 | Block 3/6 | Try 1/1
+SIC 4/4 | SNR 2/4 | Block 3/6 | Try 1/1
+SIC 4/4 | SNR 3/4 | Block 3/6 | Try 1/1
+SIC 4/4 | SNR 4/4 | Block 3/6 | Try 1/1
+SIC 4/4 | SNR 1/4 | Block 4/6 | Try 1/1
+SIC 4/4 | SNR 2/4 | Block 4/6 | Try 1/1
+SIC 4/4 | SNR 3/4 | Block 4/6 | Try 1/1
+SIC 4/4 | SNR 4/4 | Block 4/6 | Try 1/1
+SIC 4/4 | SNR 1/4 | Block 5/6 | Try 1/1
+SIC 4/4 | SNR 2/4 | Block 5/6 | Try 1/1
+SIC 4/4 | SNR 3/4 | Block 5/6 | Try 1/1
+SIC 4/4 | SNR 4/4 | Block 5/6 | Try 1/1
+SIC 4/4 | SNR 1/4 | Block 6/6 | Try 1/1
+SIC 4/4 | SNR 2/4 | Block 6/6 | Try 1/1
+SIC 4/4 | SNR 3/4 | Block 6/6 | Try 1/1
+SIC 4/4 | SNR 4/4 | Block 6/6 | Try 1/1
+
+ans = 
+
+  45 string array
+
+    "IqYXs_1"    "1.27"      "2.4319"    "3.4716"    "3.9889"
+    "IqYXs_2"    "1.5726"    "2.5913"    "3.5374"    "3.9928"
+    "IqYXs_3"    "1.6154"    "2.6334"    "3.5568"    "3.9878"
+    "IqYXs_4"    "1.6719"    "2.6027"    "3.5349"    "3.9943"
+
+ASC on=0 (tau=1e-04, P=8, Imin=30) | stop iterations: [45 42.7 42.5 40.8] | runtime [s]: [0.87 0.78 0.8 0.76]
+
+=== EXP2 ASC ===
+*** C-band Fiber-Optic Communication System ***
+------------------------------------------------------------
+Parameter                 | Value                         
+------------------------------------------------------------
+Modulation                | 16 - ASK
+Constellation offset      | 0.20
+Gaussian Shaping          | 0.00
+Pulse shape               | RRC
+Roll-off factor           | 0.010
+Precoder                  | Real orth. (FFT) + rand. phase of eigs.
+TX AWGN variance          | 1.000
+RX AWGN variance          | None
+Fiber length              | 4.0 km
+Symbol rate               | 300.0 GBd
+PD Filter                 | Active
+ADC Filter                | None
+Detector                  | Square-law detector
+------------------------------------------------------------
+
+Measured (normalized) power per symbol: 1.00
+
+Starting iterations ...
+SIC 1/4 | SNR 1/4 | Block 1/6 | Try 1/1
+SIC 1/4 | SNR 2/4 | Block 1/6 | Try 1/1
+SIC 1/4 | SNR 3/4 | Block 1/6 | Try 1/1
+SIC 1/4 | SNR 4/4 | Block 1/6 | Try 1/1
+SIC 1/4 | SNR 1/4 | Block 2/6 | Try 1/1
+SIC 1/4 | SNR 2/4 | Block 2/6 | Try 1/1
+SIC 1/4 | SNR 3/4 | Block 2/6 | Try 1/1
+SIC 1/4 | SNR 4/4 | Block 2/6 | Try 1/1
+SIC 1/4 | SNR 1/4 | Block 3/6 | Try 1/1
+SIC 1/4 | SNR 2/4 | Block 3/6 | Try 1/1
+SIC 1/4 | SNR 3/4 | Block 3/6 | Try 1/1
+SIC 1/4 | SNR 4/4 | Block 3/6 | Try 1/1
+SIC 1/4 | SNR 1/4 | Block 4/6 | Try 1/1
+SIC 1/4 | SNR 2/4 | Block 4/6 | Try 1/1
+SIC 1/4 | SNR 3/4 | Block 4/6 | Try 1/1
+SIC 1/4 | SNR 4/4 | Block 4/6 | Try 1/1
+SIC 1/4 | SNR 1/4 | Block 5/6 | Try 1/1
+SIC 1/4 | SNR 2/4 | Block 5/6 | Try 1/1
+SIC 1/4 | SNR 3/4 | Block 5/6 | Try 1/1
+SIC 1/4 | SNR 4/4 | Block 5/6 | Try 1/1
+SIC 1/4 | SNR 1/4 | Block 6/6 | Try 1/1
+SIC 1/4 | SNR 2/4 | Block 6/6 | Try 1/1
+SIC 1/4 | SNR 3/4 | Block 6/6 | Try 1/1
+SIC 1/4 | SNR 4/4 | Block 6/6 | Try 1/1
+*** C-band Fiber-Optic Communication System ***
+------------------------------------------------------------
+Parameter                 | Value                         
+------------------------------------------------------------
+Modulation                | 16 - ASK
+Constellation offset      | 0.20
+Gaussian Shaping          | 0.00
+Pulse shape               | RRC
+Roll-off factor           | 0.010
+Precoder                  | Real orth. (FFT) + rand. phase of eigs.
+TX AWGN variance          | 1.000
+RX AWGN variance          | None
+Fiber length              | 4.0 km
+Symbol rate               | 300.0 GBd
+PD Filter                 | Active
+ADC Filter                | None
+Detector                  | Square-law detector
+------------------------------------------------------------
+
+Measured (normalized) power per symbol: 1.00
+
+Starting iterations ...
+SIC 2/4 | SNR 1/4 | Block 1/6 | Try 1/1
+SIC 2/4 | SNR 2/4 | Block 1/6 | Try 1/1
+SIC 2/4 | SNR 3/4 | Block 1/6 | Try 1/1
+SIC 2/4 | SNR 4/4 | Block 1/6 | Try 1/1
+SIC 2/4 | SNR 1/4 | Block 2/6 | Try 1/1
+SIC 2/4 | SNR 2/4 | Block 2/6 | Try 1/1
+SIC 2/4 | SNR 3/4 | Block 2/6 | Try 1/1
+SIC 2/4 | SNR 4/4 | Block 2/6 | Try 1/1
+SIC 2/4 | SNR 1/4 | Block 3/6 | Try 1/1
+SIC 2/4 | SNR 2/4 | Block 3/6 | Try 1/1
+SIC 2/4 | SNR 3/4 | Block 3/6 | Try 1/1
+SIC 2/4 | SNR 4/4 | Block 3/6 | Try 1/1
+SIC 2/4 | SNR 1/4 | Block 4/6 | Try 1/1
+SIC 2/4 | SNR 2/4 | Block 4/6 | Try 1/1
+SIC 2/4 | SNR 3/4 | Block 4/6 | Try 1/1
+SIC 2/4 | SNR 4/4 | Block 4/6 | Try 1/1
+SIC 2/4 | SNR 1/4 | Block 5/6 | Try 1/1
+SIC 2/4 | SNR 2/4 | Block 5/6 | Try 1/1
+SIC 2/4 | SNR 3/4 | Block 5/6 | Try 1/1
+SIC 2/4 | SNR 4/4 | Block 5/6 | Try 1/1
+SIC 2/4 | SNR 1/4 | Block 6/6 | Try 1/1
+SIC 2/4 | SNR 2/4 | Block 6/6 | Try 1/1
+SIC 2/4 | SNR 3/4 | Block 6/6 | Try 1/1
+SIC 2/4 | SNR 4/4 | Block 6/6 | Try 1/1
+*** C-band Fiber-Optic Communication System ***
+------------------------------------------------------------
+Parameter                 | Value                         
+------------------------------------------------------------
+Modulation                | 16 - ASK
+Constellation offset      | 0.20
+Gaussian Shaping          | 0.00
+Pulse shape               | RRC
+Roll-off factor           | 0.010
+Precoder                  | Real orth. (FFT) + rand. phase of eigs.
+TX AWGN variance          | 1.000
+RX AWGN variance          | None
+Fiber length              | 4.0 km
+Symbol rate               | 300.0 GBd
+PD Filter                 | Active
+ADC Filter                | None
+Detector                  | Square-law detector
+------------------------------------------------------------
+
+Measured (normalized) power per symbol: 1.00
+
+Starting iterations ...
+SIC 3/4 | SNR 1/4 | Block 1/6 | Try 1/1
+SIC 3/4 | SNR 2/4 | Block 1/6 | Try 1/1
+SIC 3/4 | SNR 3/4 | Block 1/6 | Try 1/1
+SIC 3/4 | SNR 4/4 | Block 1/6 | Try 1/1
+SIC 3/4 | SNR 1/4 | Block 2/6 | Try 1/1
+SIC 3/4 | SNR 2/4 | Block 2/6 | Try 1/1
+SIC 3/4 | SNR 3/4 | Block 2/6 | Try 1/1
+SIC 3/4 | SNR 4/4 | Block 2/6 | Try 1/1
+SIC 3/4 | SNR 1/4 | Block 3/6 | Try 1/1
+SIC 3/4 | SNR 2/4 | Block 3/6 | Try 1/1
+SIC 3/4 | SNR 3/4 | Block 3/6 | Try 1/1
+SIC 3/4 | SNR 4/4 | Block 3/6 | Try 1/1
+SIC 3/4 | SNR 1/4 | Block 4/6 | Try 1/1
+SIC 3/4 | SNR 2/4 | Block 4/6 | Try 1/1
+SIC 3/4 | SNR 3/4 | Block 4/6 | Try 1/1
+SIC 3/4 | SNR 4/4 | Block 4/6 | Try 1/1
+SIC 3/4 | SNR 1/4 | Block 5/6 | Try 1/1
+SIC 3/4 | SNR 2/4 | Block 5/6 | Try 1/1
+SIC 3/4 | SNR 3/4 | Block 5/6 | Try 1/1
+SIC 3/4 | SNR 4/4 | Block 5/6 | Try 1/1
+SIC 3/4 | SNR 1/4 | Block 6/6 | Try 1/1
+SIC 3/4 | SNR 2/4 | Block 6/6 | Try 1/1
+SIC 3/4 | SNR 3/4 | Block 6/6 | Try 1/1
+SIC 3/4 | SNR 4/4 | Block 6/6 | Try 1/1
+*** C-band Fiber-Optic Communication System ***
+------------------------------------------------------------
+Parameter                 | Value                         
+------------------------------------------------------------
+Modulation                | 16 - ASK
+Constellation offset      | 0.20
+Gaussian Shaping          | 0.00
+Pulse shape               | RRC
+Roll-off factor           | 0.010
+Precoder                  | Real orth. (FFT) + rand. phase of eigs.
+TX AWGN variance          | 1.000
+RX AWGN variance          | None
+Fiber length              | 4.0 km
+Symbol rate               | 300.0 GBd
+PD Filter                 | Active
+ADC Filter                | None
+Detector                  | Square-law detector
+------------------------------------------------------------
+
+Measured (normalized) power per symbol: 1.00
+
+Starting iterations ...
+SIC 4/4 | SNR 1/4 | Block 1/6 | Try 1/1
+SIC 4/4 | SNR 2/4 | Block 1/6 | Try 1/1
+SIC 4/4 | SNR 3/4 | Block 1/6 | Try 1/1
+SIC 4/4 | SNR 4/4 | Block 1/6 | Try 1/1
+SIC 4/4 | SNR 1/4 | Block 2/6 | Try 1/1
+SIC 4/4 | SNR 2/4 | Block 2/6 | Try 1/1
+SIC 4/4 | SNR 3/4 | Block 2/6 | Try 1/1
+SIC 4/4 | SNR 4/4 | Block 2/6 | Try 1/1
+SIC 4/4 | SNR 1/4 | Block 3/6 | Try 1/1
+SIC 4/4 | SNR 2/4 | Block 3/6 | Try 1/1
+SIC 4/4 | SNR 3/4 | Block 3/6 | Try 1/1
+SIC 4/4 | SNR 4/4 | Block 3/6 | Try 1/1
+SIC 4/4 | SNR 1/4 | Block 4/6 | Try 1/1
+SIC 4/4 | SNR 2/4 | Block 4/6 | Try 1/1
+SIC 4/4 | SNR 3/4 | Block 4/6 | Try 1/1
+SIC 4/4 | SNR 4/4 | Block 4/6 | Try 1/1
+SIC 4/4 | SNR 1/4 | Block 5/6 | Try 1/1
+SIC 4/4 | SNR 2/4 | Block 5/6 | Try 1/1
+SIC 4/4 | SNR 3/4 | Block 5/6 | Try 1/1
+SIC 4/4 | SNR 4/4 | Block 5/6 | Try 1/1
+SIC 4/4 | SNR 1/4 | Block 6/6 | Try 1/1
+SIC 4/4 | SNR 2/4 | Block 6/6 | Try 1/1
+SIC 4/4 | SNR 3/4 | Block 6/6 | Try 1/1
+SIC 4/4 | SNR 4/4 | Block 6/6 | Try 1/1
+
+ans = 
+
+  45 string array
+
+    "IqYXs_1"    "1.2706"    "2.4316"    "3.47"      "3.99"  
+    "IqYXs_2"    "1.5727"    "2.5921"    "3.5379"    "3.9928"
+    "IqYXs_3"    "1.6154"    "2.6333"    "3.5572"    "3.9878"
+    "IqYXs_4"    "1.6719"    "2.6027"    "3.5349"    "3.9943"
+
+ASC on=1 (tau=3e-03, P=8, Imin=35) | stop iterations: [42.2 38.7 37.6 35.6] | runtime [s]: [0.47 0.41 0.39 0.36]
+Mean iteration saving: 10.0 % | mean rate change: +0.00 %
+EXP2 done.

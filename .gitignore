@@ -1,0 +1,29 @@
+# MATLAB
+*.asv
+*.autosave
+*.mex*
+slprj/
+codegen/
+
+# LaTeX build leftovers (PDFs are tracked on purpose)
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+
+# proof renders
+paper/page1.png
+
+# archives and the pristine upstream snapshot (not version controlled)
+*.zip
+extracted/
+
+# OS / editor
+Thumbs.db
+.DS_Store
+desktop.ini
+.vscode/
+.idea/

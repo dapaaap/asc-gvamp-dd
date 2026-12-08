@@ -1,0 +1,4 @@
+EXP1 16-ASK-0.2, pre-PD noise, S=1, Ptx=18 dB, Nb=4
+baseline: rate=3.4800 bpcu  stop_iter=58.2  time=4.379 s
+ASC (tau=3e-03,P=8,Imin=35): rate=3.4838 bpcu  stop_iter=46.8  time=3.412 s
+rate loss = -0.11 %  iteration saving = 19.7 %  time saving = 22.1 %
