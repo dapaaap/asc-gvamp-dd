@@ -47,12 +47,12 @@ asc-gvamp/                MATLAB implementation (fork of gvamp-sic-dd + ASC)
   gvamp.m                 main simulator; ASC args, STOPITER/STOPTIME/STOPREASON logs
   asc_base_args.m         shared name-value defaults for all experiments
   exp1_traces.m           convergence traces, baseline vs ASC (Fig. 1 / Fig. 2)
-  exp2_repeated.m         rate/SER/NMSE/iterations/runtime, 5 seeds, S = 1 and S = 4
+  exp2_repeated.m         rate/SER/NMSE/iterations/runtime, 6 blocks/SNR, S = 1 and S = 4
   exp3_sensitivity.m      sweep over τ, P, I_min
   exp4_modulation.m       system variation: 16-ASK-0.2 vs 16-ASK-1 (bipolar vs unipolar offset)
   paper_fig.m             redraws the paper figure on a light canvas, vector PDF
   exp_out/                all CSV/TXT logs, .mat traces and figures produced by the scripts
-  results/, results_asc/  raw simulator output (one .txt + .mat per run)
+  results/                raw simulator output (one .txt + .mat per run)
   helpers/                upstream helper library (VAMP, EXIT, gAMP, gx2 — vendored)
   README.md               upstream documentation of the simulator and channel model
 paper/                    IEEE conference paper (LaTeX + compiled PDF + figure)
@@ -73,7 +73,7 @@ cd asc-gvamp
 % single baseline run vs single ASC run (Fig. 1 / Fig. 2, ~10 s)
 exp1_traces
 
-% repeated experiments: 5 seeds, S = 1 and S = 4  (~2 min)
+% repeated experiments: 6 blocks/SNR, S = 1 and S = 4  (~2 min)
 exp2_repeated
 
 % parameter sensitivity of tau, P, I_min        (~1 min)
@@ -90,12 +90,17 @@ Every script writes its tables to `exp_out/` and prints a summary to the console
 default settings is:
 
 ```matlab
-out = gvamp(asc_base_args('S', 1, 'Ptx', '18', 'Nb', 4, ...
-                          'asc_on', true, 'asc_tau', 3e-3, 'asc_P', 8, 'asc_Imin', 35));
-out.info.stop_iter, out.info.stop_time, out.info.rate
+[fn, vv] = gvamp(asc_base_args('S', 1, 'Ptx', '18', 'Nb', 4, ...
+                               'asc_on', true, 'asc_tau', 3e-3, 'asc_P', 8, 'asc_Imin', 35));
+R = load(fullfile('results', vv, fn + ".mat"));
+R.IqYX(1)                 % information rate [bpcu]
+mean(R.STOPITER_ten(:))   % iterations actually run
+mean(R.STOPTIME_ten(:))   % GVAMP wall-clock time [s]
 ```
 
-`asc_on` defaults to `false`, so the same call with `asc_on = false` reproduces the published baseline.
+`gvamp` returns the name of the result file it wrote and the results sub-folder, so runs never clobber
+each other. `asc_on` defaults to `false`, so the same call with `asc_on = false` reproduces the published
+baseline.
 ASC runs are tagged in their output filename (`…,ASC=1,tau=0.003,P=8,Imin=35`), so baseline and ASC
 results never overwrite each other.
 
@@ -110,7 +115,7 @@ results never overwrite each other.
 
 Rate change −0.11 %, iteration saving 19.7 %, runtime saving 22.1 %.
 
-### Repeated runs, 5 seeds (EXP2, mean over seeds)
+### Repeated runs (EXP2, 6 independent blocks per SNR point, mean over blocks)
 
 S = 1:
 
