@@ -35,7 +35,7 @@ Generalized vector approximate message passing (GVAMP) with successive interfere
 \end{abstract}
 
 \section{Introduction}
-\IEEEPARstart{S}{hort}-reach links use intensity modulation with direct detection (IM/DD); at 300\,GBaud, however, dispersion and square-law detection cause severe ISI and phase retrieval. The receiver of Plabst \emph{et al.}~\cite{plabst2026} pairs a GAMP engine, whose output denoiser models photodetection, with SIC, approaching coherent capacity. It stops on damping collapse or after 250 iterations, long after the GMI saturates; worse, a plateau before the annealing-driven descent costs up to 20\,\% of the rate if taken for convergence. We propose an ASC on the GMI with tolerance $\tau$, window $P$, and guard $I_{\min}$, to our knowledge the first rate-aware stopping rule for GVAMP-SIC-DD.
+\IEEEPARstart{S}{hort}-reach links use intensity modulation with direct detection (IM/DD); at 300\,GBaud, however, dispersion and square-law detection cause severe ISI and phase retrieval. The receiver of Plabst \emph{et al.}~\cite{plabst2026} pairs a GAMP engine, whose output denoiser models photodetection, with SIC, approaching coherent capacity. It stops when damping collapses or after 250 iterations, long after the GMI saturates; worse, a plateau before the annealing-driven descent costs up to 20\,\% of the rate if taken for convergence. We propose an ASC on the GMI with tolerance $\tau$, window $P$, and guard $I_{\min}$, to our knowledge the first rate-aware stopping rule for GVAMP-SIC-DD.
 
 \section{System Model}
 Symbols $X_k$ follow $M$-ASK with offset $o\in[0,1]$ in $\mathcal{A}=\{\pm1,\dots,\pm(M-1)\}/(M-1)+o$; $o=0$ and $o=1$ are bipolar and unipolar. After pulse shaping and $L$\,km of fiber, the photocurrent is sampled twice per symbol,
@@ -65,7 +65,7 @@ We reproduce the pre-PD setup of~\cite{plabst2026,repo}: $M=16$, $o=0.2$, $L=4$\
 
 In Fig.~\ref{fig:conv} the curves coincide until ASC stops the detector. ASC removes 8.6--22.2\,\% of the iterations over 6--24\,dB (57.5$\to$46.5 at 18\,dB) without changing the rate (3.473 and 3.986\,bpcu, NMSE within 0.03\,dB) and cuts the runtime from 3.40 to 2.81\,s. At 12\,dB one block stops on the plateau and loses 3.4\,\%. Fewer iterations also cut the arithmetic per block and hence the energy at a fixed power; energy itself was not measured.
 
-With $P=8$, $I_{\min}=35$, raising $\tau$ from $3\times10^{-4}$ to $3\times10^{-2}$ cuts iterations from 40.3 to 33.7 at a loss of 0.00--0.18\,\%, whereas $I_{\min}=10$ fires on the plateau and loses 8.1\,\%. We adopt $(3\times10^{-3},8,35)$; at $S=4$ the saving is 10.5\,\% (16-ASK-0.2) and 2.0\,\% (unipolar 16-ASK-1).
+With $P=8$, $I_{\min}=35$, raising $\tau$ from $3\times10^{-4}$ to $3\times10^{-2}$ cuts iterations from 40.3 to 33.7 at a loss of 0.0--0.18\,\%, whereas $I_{\min}=10$ fires on the plateau and loses 8.1\,\%. We adopt $(3\times10^{-3},8,35)$; at $S=4$ the saving is 10.5\,\% (16-ASK-0.2) and 2.0\,\% (unipolar 16-ASK-1).
 
 \section{Conclusion}
 ASC removes 19\,\% of the iterations at $P_{\mathrm{tx}}=18$\,dB without measurable rate loss. The guard separates a safe saving from a collapse of up to 22\,\%, validating the hypothesis; however, $I_{\min}$ must track the annealing schedule, needing one calibration per point.
