@@ -1,6 +1,6 @@
 # 12-Slide Outline & Speaker Notes — ASC for GVAMP-SIC
 
-**Talk:** Adaptive Stopping Criterion for GVAMP-SIC Detection in Bandlimited Direct-Detection Channels
+**Talk:** Energy-Efficient Adaptive Stopping Criterion for GVAMP-SIC Detection in Bandlimited Direct-Detection Channels
 **Slot:** 15 min total = 11:00 content + 3:30 Q&A + 0:30 buffer
 **Format:** 16:9, title 40 pt, body ≥ 24 pt, ≤ 6 short bullets per slide, one idea per slide, no paragraph text on slides — say it in the notes.
 
@@ -24,7 +24,7 @@
 ## Slide 1 — Title
 
 **On slide**
-- Adaptive Stopping Criterion for GVAMP-SIC Detection in Bandlimited Direct-Detection Channels
+- Energy-Efficient Adaptive Stopping Criterion for GVAMP-SIC Detection in Bandlimited Direct-Detection Channels
 - Adif Dafa Raihan · NIM 124400055 · RC-G1
 - Teknik Telekomunikasi, ITERA
 - Course TT25-31003 · 2026
